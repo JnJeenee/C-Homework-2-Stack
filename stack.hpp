@@ -3,7 +3,7 @@ struct Node{
   Node* ptr = nullptr;
 };
 struct Stack {
-  int size = 0;
+  size_t size = 0;
   Node* top = nullptr;
 };
 int len(const char* str){
@@ -27,10 +27,10 @@ void Push(Stack* stack, const char* str){
   stack->top = ptr;
   stack->size++;
 }
-int Size(const Stack* stack){
+size_t Size(const Stack* stack){
   return stack->size;
 }
-char* Top(const Stack* stack){
+const char* Top(const Stack* stack){
   if (stack->size == 0){
     return nullptr;
   }
